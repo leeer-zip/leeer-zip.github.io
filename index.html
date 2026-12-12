@@ -94,13 +94,41 @@ h1{margin:16px 0 0;font-size:21px;line-height:1.3;font-weight:700;letter-spacing
   </nav>
 
 <style>
+.sns{margin-top:28px;padding:18px 16px 16px;border-radius:14px;background:var(--card);box-shadow:0 4px 16px var(--shadow);text-align:center}
+.sns p{margin:0;font-size:14px;font-weight:700}
+.sns small{display:block;margin-top:2px;font-size:13px;color:var(--soft)}
+.sns nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px}
+.sns a{display:flex;align-items:center;gap:10px;min-height:56px;padding:8px 12px;border-radius:12px;background:#faf6ec;text-align:left;transition:transform .12s ease,background .12s ease}
+.sns a:hover{background:#f4eedf}
+.sns a:active{transform:scale(.97)}
+.sns a:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.sns svg{flex:none;width:22px;height:22px;color:#e09a00}
+.sns b{display:block;font-size:14px;font-weight:700;line-height:1.3}
+.sns em{display:block;font-style:normal;font-size:12.5px;color:var(--soft);line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+</style>
+  <section class="sns" aria-label="개인 채널">
+    <p>부동산 이야기, 여기서도 만나요</p>
+    <small>이민경이 직접 운영하는 채널이에요</small>
+    <nav>
+      <a href="#" id="sns-insta">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".6" fill="currentColor"/></svg>
+        <span><b>인스타그램</b><em>준비 중</em></span>
+      </a>
+      <a href="#" id="sns-youtube">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="4"/><path d="M10 9.2v5.6l4.8-2.8z" fill="currentColor"/></svg>
+        <span><b>유튜브</b><em>준비 중</em></span>
+      </a>
+    </nav>
+  </section>
+
+<style>
 .foot{margin-top:40px;text-align:center}
 .tags{margin:0;font-size:13px;line-height:1.8;color:var(--soft)}
 .note{margin:10px 0 0;font-size:13px;color:var(--soft);opacity:.8}
 </style>
   <footer class="foot">
     <p class="tags">매매 · 빌딩 · 토지 · 다가구 · 상가 · 사무실 · 주택 · 아파트</p>
-    <p class="note">블로그 썸네일과 링크 주소는 임시입니다.</p>
+    <p class="note">블로그 2·3번과 개인 채널 링크는 임시입니다.</p>
   </footer>
 </div>
 
